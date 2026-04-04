@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Halo Espresso Bar</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-coffee"></i></span>
+                <span class="logo-text">Halo Espresso Bar</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1>Our Menu</h1>
+            <p>Crafted with passion, served with love</p>
+        </div>
+    </section>
+
+    <!-- Menu Navigation -->
+    <section class="menu-nav section">
+        <div class="container">
+            <div class="menu-categories">
+                <a href="#coffee" class="menu-category-btn active">
+                    <i class="fas fa-coffee"></i> Coffee
+                </a>
+                <a href="#specialty" class="menu-category-btn">
+                    <i class="fas fa-mug-hot"></i> Specialty Drinks
+                </a>
+                <a href="#cold" class="menu-category-btn">
+                    <i class="fas fa-glass-whiskey"></i> Cold Drinks
+                </a>
+                <a href="#food" class="menu-category-btn">
+                    <i class="fas fa-bread-slice"></i> Food & Snacks
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Content -->
+    <section class="menu-content section">
+        <div class="container">
+            <!-- Coffee Section -->
+            <div class="menu-category" id="coffee">
+                <div class="category-header">
+                    <i class="fas fa-coffee"></i>
+                    <h2>Coffee Classics</h2>
+                    <p>Expertly crafted espresso-based drinks made with our signature blend</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Espresso</h3>
+                            <p>Rich, bold shot of pure coffee essence</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.00</span>
+                            <span class="size">Single</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Espresso</h3>
+                            <p>Rich, bold shot of pure coffee essence</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.50</span>
+                            <span class="size">Double</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Americano</h3>
+                            <p>Espresso with hot water for a smooth, rich flavor</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Americano</h3>
+                            <p>Espresso with hot water for a smooth, rich flavor</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.00</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Latte</h3>
+                            <p>Smooth espresso with steamed milk and light foam</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Latte</h3>
+                            <p>Smooth espresso with steamed milk and light foam</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.00</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cappuccino</h3>
+                            <p>Equal parts espresso, steamed milk, and velvety foam</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cappuccino</h3>
+                            <p>Equal parts espresso, steamed milk, and velvety foam</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.00</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Flat White</h3>
+                            <p>Silky microfoam over double espresso for intense flavor</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.75</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Macchiato</h3>
+                            <p>Espresso "stained" with a touch of foamy milk</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.75</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Mocha</h3>
+                            <p>Espresso with chocolate, steamed milk, and whipped cream</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.25</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Mocha</h3>
+                            <p>Espresso with chocolate, steamed milk, and whipped cream</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.75</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Specialty Drinks Section -->
+            <div class="menu-category" id="specialty">
+                <div class="category-header">
+                    <i class="fas fa-mug-hot"></i>
+                    <h2>Specialty Drinks</h2>
+                    <p>Unique creations that push the boundaries of coffee culture</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item featured-item">
+                        <div class="menu-item-info">
+                            <h3>Nutella Latte</h3>
+                            <p>Our signature drink! Rich hazelnut chocolate spread meets smooth espresso and steamed milk</p>
+                            <span class="popular-tag"><i class="fas fa-crown"></i> Signature</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item featured-item">
+                        <div class="menu-item-info">
+                            <h3>Nutella Latte</h3>
+                            <p>Our signature drink! Rich hazelnut chocolate spread meets smooth espresso and steamed milk</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$6.00</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Caramel Macchiato</h3>
+                            <p>Vanilla-flavored latte with caramel drizzle</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.25</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Caramel Macchiato</h3>
+                            <p>Vanilla-flavored latte with caramel drizzle</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.75</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Vanilla Latte</h3>
+                            <p>Classic latte infused with Madagascar vanilla</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Hazelnut Latte</h3>
+                            <p>Smooth latte with roasted hazelnut syrup</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Maple Latte</h3>
+                            <p>Seasonal favorite with pure maple syrup</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.25</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Spanish Latte</h3>
+                            <p>Sweetened condensed milk with espresso and steamed milk</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.25</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Biscoff Latte</h3>
+                            <p>Lotus Biscoff cookie butter blended with espresso</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Matcha Latte</h3>
+                            <p>Premium Japanese matcha whisked with steamed milk</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Chai Latte</h3>
+                            <p>Aromatic spiced tea with steamed milk</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.75</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Hot Chocolate</h3>
+                            <p>Rich Belgian chocolate with steamed milk and whipped cream</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cold Drinks Section -->
+            <div class="menu-category" id="cold">
+                <div class="category-header">
+                    <i class="fas fa-glass-whiskey"></i>
+                    <h2>Cold Drinks</h2>
+                    <p>Refreshing beverages perfect for any season</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Coffee</h3>
+                            <p>Our signature brew served over ice</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Coffee</h3>
+                            <p>Our signature brew served over ice</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.50</span>
+                            <span class="size">Large</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Latte</h3>
+                            <p>Espresso and cold milk over ice</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.75</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Americano</h3>
+                            <p>Espresso with cold water over ice</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cold Brew</h3>
+                            <p>Smooth, slow-steeped coffee served cold</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Nutella Latte</h3>
+                            <p>Our famous Nutella latte served cold</p>
+                            <span class="popular-tag"><i class="fas fa-crown"></i> Signature</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.75</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Matcha Latte</h3>
+                            <p>Cold matcha with milk over ice</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.75</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Chai Latte</h3>
+                            <p>Spiced chai served cold with milk</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$5.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Fresh Smoothies</h3>
+                            <p>Strawberry Banana, Mango, or Mixed Berry</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$6.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Iced Tea</h3>
+                            <p>Freshly brewed black, green, or herbal tea</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.50</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Lemonade</h3>
+                            <p>Fresh-squeezed with a hint of mint</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.00</span>
+                            <span class="size">Regular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Food & Snacks Section -->
+            <div class="menu-category" id="food">
+                <div class="category-header">
+                    <i class="fas fa-bread-slice"></i>
+                    <h2>Food & Snacks</h2>
+                    <p>Fresh pastries, sandwiches, and sweet treats</p>
+                </div>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Butter Croissant</h3>
+                            <p>Flaky, buttery, and freshly baked every morning</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Pain au Chocolat</h3>
+                            <p>Chocolate-filled croissant pastry</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Almond Croissant</h3>
+                            <p>Croissant filled with almond cream and topped with sliced almonds</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$4.25</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Blueberry Muffin</h3>
+                            <p>Fresh blueberries in a tender, moist muffin</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.25</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Banana Bread</h3>
+                            <p>Moist, flavorful, and perfectly sweetened</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Bagel with Cream Cheese</h3>
+                            <p>Fresh bagel with your choice of plain or flavored cream cheese</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Avocado Toast</h3>
+                            <p>Mashed avocado on sourdough with cherry tomatoes and seeds</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$6.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Turkey & Swiss Sandwich</h3>
+                            <p>Oven-roasted turkey with Swiss cheese, lettuce, and honey mustard</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$8.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Caprese Panini</h3>
+                            <p>Fresh mozzarella, tomato, basil, and balsamic glaze</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$8.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Grilled Cheese</h3>
+                            <p>Classic comfort food with three cheeses on sourdough</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$6.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item featured-item">
+                        <div class="menu-item-info">
+                            <h3>New York Cheesecake</h3>
+                            <p>Creamy, rich, and perfectly baked with a graham cracker crust</p>
+                            <span class="popular-tag"><i class="fas fa-crown"></i> Signature</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$6.00</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Chocolate Brownie</h3>
+                            <p>Fudgy, rich chocolate brownie with a crispy top</p>
+                            <span class="popular-tag"><i class="fas fa-star"></i> Popular</span>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.75</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cinnamon Roll</h3>
+                            <p>Warm, gooey roll with cream cheese frosting</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.50</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h3>Cookies (3 pack)</h3>
+                            <p>Chocolate chip, oatmeal raisin, or double chocolate</p>
+                        </div>
+                        <div class="menu-item-price">
+                            <span class="price">$3.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu CTA -->
+    <section class="menu-cta section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Try Something Delicious?</h2>
+                <p>Visit us today and experience the perfect cup of coffee</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">Get Directions</a>
+                    <a href="tel:5551234567" class="btn btn-secondary btn-large">
+                        <i class="fas fa-phone"></i> Order Ahead
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon"><i class="fas fa-coffee"></i></span>
+                        <span class="logo-text">Halo Espresso Bar</span>
+                    </a>
+                    <p class="footer-tagline">Craft Coffee. Cozy Vibes. Community First.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/haloespressobar" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/haloespressobar" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com/haloespressobar" target="_blank" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Coffee Lane, Downtown</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> hello@haloespressobar.com</li>
+                    </ul>
+                </div>
+                <div class="footer-hours">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li><span>Mon - Fri</span><span>7:00 AM - 8:00 PM</span></li>
+                        <li><span>Saturday</span><span>8:00 AM - 9:00 PM</span></li>
+                        <li><span>Sunday</span><span>8:00 AM - 7:00 PM</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Halo Espresso Bar. All rights reserved.</p>
+                <p>Crafted with <i class="fas fa-heart"></i> and caffeine</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
